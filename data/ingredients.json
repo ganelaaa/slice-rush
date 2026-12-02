@@ -1,0 +1,20 @@
+{
+  "stock": {
+    "tomato sauce": 7,
+    "white sauce": 3,
+    "pepperoni": 5,
+    "mushroom": 4,
+    "olive": 3,
+    "onion": 4,
+    "sausage": 3
+  },
+  "restock_prices": {
+    "tomato sauce": 1.0,
+    "white sauce": 1.5,
+    "pepperoni": 2.0,
+    "mushroom": 1.5,
+    "olive": 1.5,
+    "onion": 1.0,
+    "sausage": 2.0
+  }
+}
