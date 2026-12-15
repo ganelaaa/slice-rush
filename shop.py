@@ -66,6 +66,9 @@ class PizzaShop:
 
         Group Member: Angelina Nguyen (TO DO)
         """
+        self.inventory = inventory
+        self.orders = orders
+        self.settings = settings
         raise NotImplementedError
 
     def get_pizza_order(self):
