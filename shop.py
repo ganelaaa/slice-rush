@@ -69,13 +69,31 @@ class PizzaShop:
         self.inventory = inventory
         self.orders = orders
         self.settings = settings
+        self.current_order = None
+        self.current_pizza = None
+        self.money = 0.0
+        self.rating = settings.get("starting_rating", 5)
+        self.clock = 0
+        self.results = []
         raise NotImplementedError
 
     def get_pizza_order(self):
         """Move to the next customer and start a new pizza.
 
         Group Member: Angelina Nguyen (TO DO)
+
+        Returns:
+            Order: The next order, or None if no orders remain.
         """
+        if not self.orders:
+            return None
+        order = self.orders.pop(0)
+        print(f"\n{order.customer_name} wants a pizza with "
+              f"{order.sauce} and {' ,  '.join(sorted(order.toppings))}.")
+        self.current_order = order
+        self.current_pizza = Pizza(sauce=order.sauce)
+        return order
+        
         raise NotImplementedError
 
 
