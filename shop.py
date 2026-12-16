@@ -94,6 +94,49 @@ class PizzaShop:
         self.current_pizza = Pizza(sauce=order.sauce)
         return order
 
+    def choose_topping(self, name, substitute_for=None):
+        """Add a topping to the current pizza, handling missing stock.
+
+        Group Member: Angelina Nguyen
+        
+        Args:
+            name (str): The topping the player wants to add.
+            substitute_for (str, optional): The topping this replaces
+                if the player is substracting for an unavailable one.
+
+        Returns:
+            bool: True if a topping was added, False otherwise.
+        """
+        if self.inventory.stock.get(name, 0) > 0:
+            self.inventory.use_ingredients([name])
+            self.current_pizza.add_topping(name)
+            return True
+
+        print(f"\nWe're out of {name}.")
+        choice = input("Substitute another topping (s) or rush restock (r)? ").strip().lower()
+
+        if choice == "r":
+            price = self.inventory.restock_prices.get(name, 0)
+            if self.money < price:
+                print(f"Not enough money - a rush restock costs ${price{.")
+                return False
+            self.money = self.inventory.rush_restock(name, self.money)
+            self.clock += self.settings.get("restock_minutes", 2)
+            self.inventory.use_ingredients([name])
+            self.current_pizza.add_topping(name)
+            return True
+
+        if choice == "s":
+            replacement = input("Which topping instead? ").strip()
+            if self.invenotry.stock.get(replacement, 0) > 0:
+                self.inventory.use_ingredients([replacement])
+                self.current_pizza.add_topping(replacement)
+                return True
+            print(f"We're out of {replacement} too.")
+            return False
+
+        print("No topping added.")
+        return True
 
 if __name__ == "__main__":
     inventory = Inventory({"tomato": 2, "pepperoni": 1, "olive": 0},
