@@ -64,7 +64,7 @@ class PizzaShop:
     def __init__(self, inventory, orders, settings):
         """Set up a new shift.
 
-        Group Member: Angelina Nguyen (TO DO)
+        Group Member: Angelina Nguyen
         """
         self.inventory = inventory
         self.orders = orders
@@ -80,7 +80,7 @@ class PizzaShop:
     def get_pizza_order(self):
         """Move to the next customer and start a new pizza.
 
-        Group Member: Angelina Nguyen (TO DO)
+        Group Member: Angelina Nguyen
 
         Returns:
             Order: The next order, or None if no orders remain.
