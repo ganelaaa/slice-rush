@@ -89,11 +89,10 @@ class PizzaShop:
             return None
         order = self.orders.pop(0)
         print(f"\n{order.customer_name} wants a pizza with "
-              f"{order.sauce} and {' ,  '.join(sorted(order.toppings))}.")
+              f"{order.sauce} and {' , '.join(sorted(order.toppings))}.")
         self.current_order = order
         self.current_pizza = Pizza(sauce=order.sauce)
         return order
-        raise NotImplementedError
 
 
 if __name__ == "__main__":
