@@ -1,0 +1,16 @@
+[
+  {"name": "Maya", "order": ["tomato sauce", "pepperoni", "mushroom", "olive"],
+   "patience": 8, "base_price": 12.0, "pickiness": 2, "arrival_time": 0},
+  {"name": "Leo", "order": ["white sauce", "sausage", "onion"],
+   "patience": 6, "base_price": 10.0, "pickiness": 1, "arrival_time": 2},
+  {"name": "Priya", "order": ["tomato sauce", "olive", "onion"],
+   "patience": 9, "base_price": 11.0, "pickiness": 3, "arrival_time": 6},
+  {"name": "Sam", "order": ["tomato sauce", "pepperoni", "sausage"],
+   "patience": 7, "base_price": 12.0, "pickiness": 1, "arrival_time": 10},
+  {"name": "Ava", "order": ["white sauce", "mushroom", "olive"],
+   "patience": 8, "base_price": 11.0, "pickiness": 2, "arrival_time": 14},
+  {"name": "Jordan", "order": ["tomato sauce", "olive", "pepperoni"],
+   "patience": 10, "base_price": 13.0, "pickiness": 3, "arrival_time": 18},
+  {"name": "Nia", "order": ["tomato sauce", "mushroom", "onion"],
+   "patience": 6, "base_price": 10.0, "pickiness": 1, "arrival_time": 22}
+]
