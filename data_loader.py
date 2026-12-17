@@ -9,6 +9,9 @@ REQUIRED_FILES = ("customers.json", "ingredients.json", "settings.json")
 def _read_json(path):
     """Read one JSON file and return its contents.
 
+    Primary author: Joel Simmons
+    Techniques claimed: 4 (with statements), 12 (json.load).
+
     Raises FileNotFoundError if the file is missing and ValueError if the
     file is not valid JSON.
     """
@@ -23,6 +26,8 @@ def _read_json(path):
 
 def _check_ingredients(ingredients):
     """Check the "stock" and "restock_prices" sections of ingredients.json.
+
+    Primary author: Joel Simmons
 
     Stock amounts must be non-negative whole numbers, prices must be
     non-negative numbers, and both sections must list the same ingredients.
@@ -88,7 +93,8 @@ def _check_settings(settings, customers):
 def load_game_data(folder):
     """Load and check customers, ingredients, and settings.
 
-    Group Member: Joel Simmons
+    Primary author: Joel Simmons
+    Technique claimed: 8 (comprehensions).
 
     Args:
         folder (str or Path): folder containing customers.json,

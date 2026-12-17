@@ -1,0 +1,15 @@
+student_key,student_name,file,function,individual_claim,techniques,algorithm,commits,contribution_mode,notes
+GANELA_KEY,Ganela Mayo-Johnson,shop.py,PizzaShop.score_order,1,7,yes,GANELA_COMMIT,individual,
+GANELA_KEY,Ganela Mayo-Johnson,shop.py,PizzaShop.serve_order,2,6,no,GANELA_COMMIT,individual,
+GANELA_KEY,Ganela Mayo-Johnson,main.py,parse_command,,13,no,GANELA_COMMIT,individual,Originally assigned to Shuaib Syed who did not contribute
+GANELA_KEY,Ganela Mayo-Johnson,main.py,show_shift_summary,,9,no,GANELA_COMMIT,individual,Originally assigned to Shuaib Syed who did not contribute
+GANELA_KEY,Ganela Mayo-Johnson,main.py,parse_args,,5,no,GANELA_COMMIT,individual,Originally assigned to Shuaib Syed who did not contribute
+GANELA_KEY,Ganela Mayo-Johnson,main.py,run_order_turn,,,no,GANELA_COMMIT,individual,Originally assigned to Obeyd Shifa; written by Ganela
+GANELA_KEY,Ganela Mayo-Johnson,shop.py,Inventory.use_ingredients,,,no,5b8cb47_FULL_HASH,individual,
+ANGELINA_KEY,Angelina Nguyen,shop.py,PizzaShop.get_pizza_order,1,3,no,461ef29_FULL_HASH;c729b21_FULL_HASH,individual,
+ANGELINA_KEY,Angelina Nguyen,shop.py,PizzaShop.choose_topping,2,2,no,2c2a202_FULL_HASH,individual,Ganela fixed two typos so the file runs (f-string brace and misspelled inventory)
+JOEL_KEY,Joel Simmons,data_loader.py,load_game_data,1,8,no,abe6f98_FULL_HASH;c23ff87_FULL_HASH,individual,
+JOEL_KEY,Joel Simmons,data_loader.py,_check_ingredients,2,,no,abe6f98_FULL_HASH;c23ff87_FULL_HASH,individual,
+JOEL_KEY,Joel Simmons,data_loader.py,_read_json,,4;12,no,abe6f98_FULL_HASH;c23ff87_FULL_HASH,individual,
+OBEYD_KEY,Obeyd Shifa,shop.py,Inventory.rush_restock,1,,no,e46260a_FULL_HASH,individual,
+OBEYD_KEY,Obeyd Shifa,pizza.py,Pizza.__eq__,2,14,no,15ee57e_FULL_HASH,individual,Instructor noted __eq__ may be too small; Ganela changed the ingredients path so pizza.py loads from any folder

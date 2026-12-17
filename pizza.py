@@ -1,7 +1,8 @@
-
+"""Pizza and Order classes for Slice Rush."""
 import json
+from pathlib import Path
 
-with open("data/ingredients.json", "r") as file:
+with open(Path(__file__).parent / "data" / "ingredients.json", "r") as file:
     ingredients = json.load(file)
 
 VALID_TOPPINGS = {
@@ -75,6 +76,11 @@ class Pizza:
         self.toppings.discard(name)
         
     def __eq__(self, other):
+        """Compare two pizzas by sauce and toppings.
+
+        Primary author: Obeyd Shifa
+        Technique claimed: 14 (magic methods).
+        """
         if not isinstance(other, Pizza):
             raise TypeError("Not a pizza object.")
         return self.sauce == other.sauce and self.toppings == other.toppings
