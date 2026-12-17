@@ -41,10 +41,26 @@ class Inventory:
         return []
 
     def rush_restock(self, name, money):
-        """Buy one more of an ingredient if the player can afford it.
+        """If the player has enough money, restock the given ingredient.
+        
+        Args:
+            name (str): The ingredient to restock.
+            money (float): The player's current amount of money.
+        
+        Returns: 
+            The player's remaining money after restocking, 
+            or the original amount of money if they didn't have enough for the restock."""
+            
+        if name not in self.restock_prices:
+            raise ValueError(f"Invalid ingredient: {name}")
 
-        Group Member: Obeyd Shifa (TO DO)
-        """
+        price = self.restock_prices[name]
+
+        if money >= price:
+            self.stock[name] += 1
+            return money - price
+
+        return money
 
 
 class PizzaShop:
